@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NYLA PARTNERS</title>
+<meta name="description" content="NYLA PARTNERS serves clients globally, with an active network in the US, UAE, Hong Kong, and London. The company provides consulting and intermediary services while maintaining investments in alternative &amp; traditional assets.">
+<link rel="icon" href="logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Cormorant+SC:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=12">
+</head>
+<body class="home">
+<main>
+  <header class="masthead reveal" style="--i:0">
+    <a href="./" aria-label="NYLA PARTNERS home"><img src="logo.jpg" alt="" width="222" height="224"></a>
+    <h1>NYLA PARTNERS</h1>
+    <div class="rule"></div>
+  </header>
+  <div class="content">
+  <div class="intro reveal" style="--i:1">
+    <p>NYLA PARTNERS serves clients globally, with an active network in the US, UAE, Hong Kong, and London.</p>
+    <p>The company provides consulting and intermediary services while maintaining investments in alternative &amp; traditional assets.</p>
+  </div>
+  <div class="contact reveal" style="--i:2">
+    <a href="mailto:contact@nylapartners.com"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></span><span class="link">contact@nylapartners.com</span></a>
+  </div>
+  </div>
+</main>
+<nav class="menu" aria-label="Main"><ul><li><a href="./" aria-current="page">About</a></li><li><a href="ethos/">Our Ethos</a></li><li><a href="services/">Services</a></li><li><a href="legal/">Legal Notices</a></li></ul></nav>
+<footer>©<span id="yr">2025</span> - All rights reserved</footer>
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+setTimeout(() => document.documentElement.classList.add('done'), 1600);
+document.querySelectorAll('.flip').forEach(f => {
+  const turn = () => f.setAttribute('aria-pressed', f.classList.toggle('on'));
+  f.addEventListener('click', turn);
+  f.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); turn(); } });
+});
+</script>
+</body>
+</html>

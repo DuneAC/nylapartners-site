@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal Notices | NYLA PARTNERS</title>
+<meta name="description" content="NYLA PARTNERS serves clients globally, with an active network in the US, UAE, Hong Kong, and London. The company provides consulting and intermediary services while maintaining investments in alternative &amp; traditional assets.">
+<link rel="icon" href="../logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Cormorant+SC:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=12">
+</head>
+<body class="inner">
+<main>
+  <header class="masthead reveal" style="--i:0">
+    <a href="../" aria-label="NYLA PARTNERS home"><img src="../logo.jpg" alt="" width="222" height="224"></a>
+    <h1>NYLA PARTNERS</h1>
+    <div class="rule"></div>
+  </header>
+  <p class="page-title reveal" style="--i:1"><span>Legal Notices</span></p>
+  <div class="content">
+  <div class="legal">
+    <section class="reveal" style="--i:1"><h2>No Investment Advice</h2><p>The information provided on this website is for general informational purposes only and should not be construed as investment, financial, legal, or tax advice. Users should conduct their own due diligence and seek independent professional advice before making any business decisions.</p></section>
+    <section class="reveal" style="--i:2"><h2>Electronic Communications</h2><p>Any communication from Nyla, including emails, is confidential and intended solely for the recipient. If you receive a message in error, please delete it and notify the sender immediately. Nyla makes no representation regarding the accuracy, completeness, or reliability of information shared via electronic communication. No email or message constitutes an offer to buy or sell any asset, nor should it be relied upon as professional advice.</p></section>
+    <section class="reveal" style="--i:3"><h2>Privacy &amp; Data Protection</h2><p>NYLA PARTNERS may collect and store personal data as necessary to respond to inquiries, conduct business operations, and comply with legal obligations. We do not sell or share personal data with third parties except where required by law or necessary for business functions. Users have the right to request access, correction, or deletion of their personal information by contacting us.</p></section>
+    <section class="reveal" style="--i:4"><h2>Compliance</h2><p>Any business conducted by the company is subject to the relevant laws of the jurisdictions in which we operate. For any compliance-related inquiries, please contact <a class="link" href="mailto:compliance@nylapartners.com">compliance@nylapartners.com</a>.</p></section>
+  </div>
+  </div>
+</main>
+<nav class="menu" aria-label="Main"><ul><li><a href="../">About</a></li><li><a href="../ethos/">Our Ethos</a></li><li><a href="../services/">Services</a></li><li><a href="../legal/" aria-current="page">Legal Notices</a></li></ul></nav>
+<footer>©<span id="yr">2025</span> - All rights reserved</footer>
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+setTimeout(() => document.documentElement.classList.add('done'), 1600);
+document.querySelectorAll('.flip').forEach(f => {
+  const turn = () => f.setAttribute('aria-pressed', f.classList.toggle('on'));
+  f.addEventListener('click', turn);
+  f.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); turn(); } });
+});
+</script>
+</body>
+</html>
