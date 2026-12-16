@@ -159,6 +159,9 @@ footer { text-align: center; font-size: 13px; letter-spacing: .04em; color: var(
   main { padding: 0 22px 60px; }
   .masthead { padding-top: 42px; }
   .masthead img { width: 56px; margin-bottom: 22px; }
+  .home .masthead img { width: 156px; margin-bottom: 24px; }
+  .home .masthead { padding-top: 26px; }
+  .home main { padding-bottom: 46px; }
   .intro { font-size: 20px; }
   .cards, .ethos { grid-template-columns: 1fr; }
   .ethos { gap: 12px; margin-top: 16px; grid-auto-rows: auto; }
@@ -188,7 +191,7 @@ footer { text-align: center; font-size: 13px; letter-spacing: .04em; color: var(
   .home .content { flex: none; }
 
   .home .masthead { padding-top: 0; }
-  .home .masthead img { width: clamp(44px, 8vh, 72px); margin-bottom: clamp(12px, 3.4vh, 30px); }
+  .home .masthead img { width: clamp(72px, 21.5vh, 172px); margin-bottom: clamp(12px, 3.4vh, 32px); }
   .home .masthead h1 { font-size: clamp(38px, min(7vw, 10vh), 82px); }
   .home .rule { margin-top: clamp(14px, 4vh, 38px); }
   .home .intro { margin-top: clamp(14px, 4vh, 34px); font-size: clamp(17px, 2.7vh, 22px); }
