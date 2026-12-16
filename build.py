@@ -40,7 +40,7 @@ def page(key, title, body):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Cormorant+SC:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{root}style.css?v=12">
+<link rel="stylesheet" href="{root}style.css?v=14">
 </head>
 <body class="{"home" if key == "about" else "inner"}">
 <main>
@@ -109,11 +109,11 @@ ETHOS_ICONS = [
     icon('<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.3"/><path d="M3.5 19c.6-3.3 2.8-5 5.5-5s4.9 1.7 5.5 5"/><path d="M14.8 14.6c.7-.4 1.4-.6 2.2-.6 2.2 0 3.7 1.4 4.2 4"/>'),
     icon('<path d="M12 3l8 6-8 12-8-12z"/><path d="M4 9h16"/><path d="M9 3.8L12 9l3-5.2M12 9v12"/>'),
 ]
-FLIP = icon('<path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/>')
-ethos = '  <p class="hint-line reveal" style="--i:1">' + FLIP + 'Select a principle to turn it over</p>\n  <div class="ethos">\n' + "\n".join(
+PLUS = icon('<path d="M12 5v14M5 12h14"/>')
+ethos = '  <p class="hint-line reveal" style="--i:1">' + PLUS + 'Select a principle to open it</p>\n  <div class="ethos">\n' + "\n".join(
     f'    <div class="flip reveal" style="--i:{i+2}" role="button" tabindex="0" aria-pressed="false"><div class="inner">'
-    f'<div class="face front"><span class="num">0{i+1}</span><span class="eico">{ETHOS_ICONS[i]}</span><h2>{h}</h2><span class="turn">{FLIP}</span></div>'
-    f'<div class="face back"><ul>' + "".join(f"<li>{x}</li>" for x in items) + f'</ul><span class="turn">{FLIP}</span></div>'
+    f'<div class="face front"><span class="num">0{i+1}</span><span class="eico">{ETHOS_ICONS[i]}</span><h2>{h}</h2><span class="turn">{PLUS}</span></div>'
+    f'<div class="face back"><ul>' + "".join(f"<li>{x}</li>" for x in items) + f'</ul><span class="turn">{PLUS}</span></div>'
     '</div></div>'
     for i, (h, items) in enumerate(ETHOS)) + "\n  </div>"
 
@@ -219,12 +219,12 @@ services = f"""  <div class="intro reveal" style="--i:1">
     <p>We specialize in Quantitative Investment Management and Private Deal Structuring.</p>
     <p>Leveraging a global network, we partner with top consulting and fin-tech firms to drive innovation and growth.</p>
   </div>
-  <p class="hint-line reveal" style="--i:2">{FLIP}Select a service to turn it over</p>
+  <p class="hint-line reveal" style="--i:2">{PLUS}Select a service to open it</p>
   <div class="ethos svc-grid">
 """ + "\n".join(
     f'    <div class="flip svc reveal" style="--i:{i+3}" role="button" tabindex="0" aria-pressed="false"><div class="inner">'
-    f'<div class="face front"><div class="img">{ART[k]}</div><div class="cap"><span class="eico">{ICONS[k]}</span><h2>{t}</h2></div><span class="turn">{FLIP}</span></div>'
-    f'<div class="face back"><p>{p}</p><span class="turn">{FLIP}</span></div>'
+    f'<div class="face front"><div class="img">{ART[k]}</div><div class="cap"><span class="eico">{ICONS[k]}</span><h2>{t}</h2></div><span class="turn">{PLUS}</span></div>'
+    f'<div class="face back"><p>{p}</p><span class="turn">{PLUS}</span></div>'
     '</div></div>'
     for i, (k, t, p) in enumerate(SERVICES)) + "\n  </div>"
 

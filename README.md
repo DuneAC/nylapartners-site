@@ -22,5 +22,5 @@ Static site served by GitHub Pages from the `docs/` folder.
   window height (`vh`) inside the `@media (min-width: 641px)` block at the end of `style.css`.
 - Ethos bullet text is sized from the tile width so each bullet fits on one line where the
   window allows. Longer bullets need a smaller divisor in that `font-size` rule.
-- Flip tiles put both faces in one grid cell, so a tile is as tall as its longer face and
-  the page height does not change when a tile turns.
+- Tiles put both faces in one grid cell, so a tile is as tall as its longer face and the
+  page height does not change when a tile opens. The navy face slides up over the front.
